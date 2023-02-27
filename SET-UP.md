@@ -9,8 +9,7 @@
 # **Install Mysql**
 1. Visit offical website: https://dev.mysql.com/downloads/installer/
 2. Install another library to use the MySQL database: 
-***
-`pip install mysqlclient`
+* `pip install mysqlclient`
 
 
 
